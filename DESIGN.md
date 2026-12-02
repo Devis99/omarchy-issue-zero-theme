@@ -34,7 +34,7 @@ The set is one comic issue, ordered from the first sign of trouble to the claw r
 - Each page has its own layout. Borders, gutters, inks and level of detail stay the same.
 - Big flat shapes and a few confident shadows, with no debris, speckle, grain or glow. The Hand wall sets the level of detail.
 - The figure stands naturally, seen from behind at three-quarters. A figure facing a light source is a plain silhouette with a thin rim.
-- Export PNGs without colour-space chunks, because some tools refuse to read them.
+- Export images without colour-space chunks, because some tools refuse to read them.
 
 ## Avoid
 
