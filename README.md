@@ -6,8 +6,6 @@ A comic-book Omarchy theme about a city where something enormous has started tur
 
 ![Issue Zero Omarchy theme preview](preview.png)
 
-![Issue Zero unlock screen mockup: a comic book cover titled Omarchy Issue Zero above the password box](preview-unlock.png)
-
 ## Install
 
 ```bash
@@ -17,8 +15,8 @@ omarchy theme install https://github.com/Devis99/omarchy-issue-zero-theme
 ## What's Included
 
 - Core Omarchy colours, a sage-to-pink window border and a matching bar, menu, launcher and popups.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus Yaru-sage icons.
-- A comic-cover Plymouth unlock image and a 10-wallpaper set in `backgrounds/`.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp.
+- A 10-wallpaper set in `backgrounds/`.
 - The palette as a Base24 scheme in `issue-zero-base24.yaml`.
 
 ## Palette
@@ -29,7 +27,7 @@ It is a dark theme with soft text and very few colours. Text sits below the usua
 
 ## Wallpapers
 
-All wallpapers are 3840x2160, generated with AI (Codex image generation) in a flat inked comic style and upscaled. The theme is released under the MIT License. Scene notes are in `backgrounds/SOURCES.md`.
+All wallpapers are 3840x2160, generated with AI (Codex image generation) in a flat inked comic style and upscaled. The theme is released under the MIT License. Scene notes are in `SOURCES.md`.
 
 <table>
   <tr>

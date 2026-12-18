@@ -24,8 +24,6 @@ Pink marks a state and never draws structure. It does not outline boxes, divide 
 - Menu and launcher: the selected row is a solid dark sage with bright text and a thin sage outline. It must be easy to follow with the keyboard.
 - Text is deliberately softer than most dark themes, at about 11.7:1 on the background.
 
-- Unlock screen: the cover of the issue, with the stock Omarchy letters as its title, so the password box sits below the figure walking into the mouth.
-
 ## Wallpapers
 
 The set is one comic issue, ordered from the first sign of trouble to the claw reaching for the figure. Rules that hold across all seven:
