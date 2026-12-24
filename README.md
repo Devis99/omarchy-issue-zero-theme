@@ -1,5 +1,7 @@
 # Issue Zero Omarchy Theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/issue-zero)
+
 A comic-book Omarchy theme about a city where something enormous has started turning up at night. Every wallpaper is a page of the same issue: a lone figure in a long coat, a monster too big to fit in the panel, and a black page around it all. The screen is built the same way, with warm black and cream paper as the page, sage for the city, and one hot pink for what needs your attention.
 
 ## Preview
